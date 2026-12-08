@@ -111,6 +111,23 @@ variant-calls:
       field: FORMAT
       name: AF
     rename-contigs: true
+  seqc2-wes-qbic-varlociraptor-atom:
+    labels:
+      site: qbic
+      workflow-management: Nextflow 25.10.4
+      pipeline: nf-core/sarek 3.11.0
+      adapter-trimming: fastp 1.1.0
+      read-mapping: bwamem 0.7.19
+      recalibration: gatk4 4.7.0.0
+      variant-detection: varlociraptor 8.12.0
+      annotation:
+    path: seqc2/bqsr/tumor-wes_vs_normal-wes.freebayes.somatic.varlociraptor.vcf.gz
+    tumor_sample_name: tumor
+    benchmark: seqc2-wes
+    vaf-field:
+      field: FORMAT
+      name: AF
+    rename-contigs: true
   seqc2-wes-qbic-varlociraptor-strelka:
     labels:
       site: qbic
@@ -275,6 +292,23 @@ variant-calls:
       variant-detection: varlociraptor 8.7.4
       annotation:
     path: seqc2/bqsr/tumor-ffpe_vs_normal-ffpe.freebayes.somatic.varlociraptor.fdr-controlled.bcf
+    tumor_sample_name: tumor
+    benchmark: seqc2-ffpe
+    vaf-field:
+      field: FORMAT
+      name: AF
+    rename-contigs: true
+  seqc2-ffpe-qbic-varlociraptor-atom:
+    labels:
+      site: qbic
+      workflow-management: Nextflow 25.10.4
+      pipeline: nf-core/sarek 3.11.0
+      adapter-trimming: fastp 1.1.0
+      read-mapping: bwamem 0.7.19
+      recalibration: gatk4 4.7.0.0
+      variant-detection: varlociraptor 8.12.0
+      annotation:
+    path: seqc2/bqsr/tumor-ffpe_vs_normal-ffpe.freebayes.somatic.varlociraptor.vcf.gz
     tumor_sample_name: tumor
     benchmark: seqc2-ffpe
     vaf-field:
