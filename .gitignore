@@ -43,3 +43,7 @@ bm-imgag/*.bai
 bm-imgag/**/*.tbi
 bm-seqc2/*.bai
 bm-seqc2/**/*.tbi
+
+# other files
+.DS_Store
+__pycache__
